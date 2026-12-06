@@ -188,7 +188,7 @@ function ExtendedSections(){
     and the experiences shaping what I create.
   </p>
   <a
-    href="/resume/Oishi_Paul_Resume.pdf"
+    href="/resume/Oishi_Paul_Resume_Updated%20(1).pdf"
     target="_blank"
     rel="noopener noreferrer"
   >
