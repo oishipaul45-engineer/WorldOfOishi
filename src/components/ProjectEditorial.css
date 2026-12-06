@@ -1,0 +1,74 @@
+.scene.editorial-scene {
+  position: fixed;
+  left: 49%;
+  right: 7%;
+  top: 0;
+  bottom: 0;
+  transform: none !important;
+  opacity: 1;
+  pointer-events: none;
+}
+
+.scene.editorial-scene::before {
+  display: none !important;
+}
+
+.original-artwork {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(100%, 68vh, 700px);
+  margin: 0;
+  transform: translate(-50%, -50%);
+  animation: artworkReveal .85s ease both;
+}
+
+.original-artwork img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 24px 70px rgba(0,0,0,.28);
+}
+
+.artwork-border {
+  position: absolute;
+  inset: -9px;
+  border: 1px solid;
+  opacity: .4;
+  transform: rotate(-2deg);
+}
+
+@keyframes artworkReveal {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@media(max-width:850px) {
+
+  .scene.editorial-scene {
+    left: 10%;
+    right: 10%;
+    top: 75px;
+    bottom: auto;
+    height: 32svh;
+  }
+
+  .original-artwork {
+    width: min(100%, 30svh);
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .original-artwork {
+    animation: none;
+  }
+}

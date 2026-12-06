@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise"
+      baseFrequency=".72" numOctaves="3"
+      stitchTiles="stitch"/>
+  </filter>
+  <pattern id="grid" width="40" height="40"
+    patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none"
+      stroke="#FFC260" stroke-opacity=".08"/>
+  </pattern>
+</defs>
+
+<rect width="800" height="800" fill="#302419"/>
+<rect width="800" height="800" fill="url(#grid)"/>
+
+<g font-family="Arial, sans-serif">
+<text x="35" y="40" font-size="12"
+  letter-spacing="5" fill="#FFC260">
+  WORLD OF OISHI / 02
+</text>
+
+<circle cx="590" cy="210" r="145" fill="#FFC260"/>
+<g stroke="#FFC260" opacity=".4" stroke-width="1">
+<path d="M90 90 V580 M190 90 V580 M290 90 V580 M390 90 V580 M490 90 V580 M590 90 V580 M690 90 V580"/>
+<path d="M90 180 H690 M90 280 H690 M90 380 H690 M90 480 H690"/>
+</g>
+<path d="M105 535 V290 L275 190 V535Z" fill="#B6A28C" stroke="#302419" stroke-width="4"/>
+<path d="M290 535 V120 H480 V535Z" fill="#EBDFCE" stroke="#302419" stroke-width="4"/>
+<path d="M490 535 V325 L690 195 V535Z" fill="#D4BE9E" stroke="#302419" stroke-width="4"/>
+<g fill="#302419">
+<rect x="135" y="315" width="38" height="62"/>
+<rect x="195" y="285" width="38" height="62"/>
+<rect x="320" y="165" width="48" height="75"/>
+<rect x="403" y="165" width="48" height="75"/>
+<rect x="320" y="280" width="48" height="75"/>
+<rect x="403" y="280" width="48" height="75"/>
+<rect x="320" y="395" width="48" height="75"/>
+<rect x="403" y="395" width="48" height="75"/>
+<rect x="535" y="350" width="42" height="72"/>
+<rect x="607" y="305" width="42" height="72"/>
+</g>
+<path d="M75 535 H725 M105 555 H695 M135 575 H665" stroke="#FFC260" stroke-width="5"/>
+
+<text x="35" y="710"
+  font-weight="900"
+  font-size="75"
+  letter-spacing="-5"
+  fill="#F0E8DB">CAMPVERSE</text>
+
+<text x="40" y="750"
+  font-size="12"
+  letter-spacing="3"
+  fill="#FFC260">SPACES FOR CONNECTION</text>
+
+<path d="M40 775H760"
+  stroke="#FFC260" stroke-width="3"/>
+</g>
+
+<rect width="800" height="800"
+  filter="url(#grain)"
+  opacity=".075"
+  style="mix-blend-mode:soft-light"/>
+</svg>

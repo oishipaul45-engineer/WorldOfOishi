@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise"
+      baseFrequency=".72" numOctaves="3"
+      stitchTiles="stitch"/>
+  </filter>
+  <pattern id="grid" width="40" height="40"
+    patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none"
+      stroke="#FF4DB2" stroke-opacity=".08"/>
+  </pattern>
+</defs>
+
+<rect width="800" height="800" fill="#351323"/>
+<rect width="800" height="800" fill="url(#grid)"/>
+
+<g font-family="Arial, sans-serif">
+<text x="35" y="40" font-size="12"
+  letter-spacing="5" fill="#FF4DB2">
+  WORLD OF OISHI / 03
+</text>
+
+<g transform="rotate(-14 300 340)">
+<rect x="90" y="120" width="390" height="390" fill="#FF4DB2"/>
+<rect x="115" y="145" width="340" height="340" fill="none" stroke="#351323" stroke-width="3"/>
+<text x="130" y="210" font-size="38" font-weight="900" fill="#351323">SOUND</text>
+<text x="130" y="255" font-size="38" font-weight="900" fill="#351323">CULTURE.</text>
+</g>
+<g>
+<circle cx="490" cy="340" r="225" fill="#171419" stroke="#EAE1D5" stroke-width="3"/>
+<circle cx="490" cy="340" r="205" fill="none" stroke="#685160" stroke-width="2"/>
+<circle cx="490" cy="340" r="185" fill="none" stroke="#685160" stroke-width="2"/>
+<circle cx="490" cy="340" r="160" fill="none" stroke="#685160" stroke-width="2"/>
+<circle cx="490" cy="340" r="135" fill="none" stroke="#685160" stroke-width="2"/>
+<circle cx="490" cy="340" r="110" fill="none" stroke="#685160" stroke-width="2"/>
+<circle cx="490" cy="340" r="75" fill="#FF4DB2"/>
+<circle cx="490" cy="340" r="12" fill="#171419"/>
+</g>
+<path d="M75 590 Q100 530 125 590 T175 590 T225 590 T275 590 T325 590 T375 590 T425 590 T475 590 T525 590 T575 590 T625 590 T675 590" stroke="#FF4DB2" fill="none" stroke-width="4"/>
+
+<text x="35" y="710"
+  font-weight="900"
+  font-size="75"
+  letter-spacing="-5"
+  fill="#F0E8DB">SONORA</text>
+
+<text x="40" y="750"
+  font-size="12"
+  letter-spacing="3"
+  fill="#FF4DB2">SOUND HAS A SHAPE</text>
+
+<path d="M40 775H760"
+  stroke="#FF4DB2" stroke-width="3"/>
+</g>
+
+<rect width="800" height="800"
+  filter="url(#grain)"
+  opacity=".075"
+  style="mix-blend-mode:soft-light"/>
+</svg>

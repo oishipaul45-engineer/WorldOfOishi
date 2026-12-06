@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise"
+      baseFrequency=".72" numOctaves="3"
+      stitchTiles="stitch"/>
+  </filter>
+  <pattern id="grid" width="40" height="40"
+    patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none"
+      stroke="#5EDBFF" stroke-opacity=".08"/>
+  </pattern>
+</defs>
+
+<rect width="800" height="800" fill="#122B35"/>
+<rect width="800" height="800" fill="url(#grid)"/>
+
+<g font-family="Arial, sans-serif">
+<text x="35" y="40" font-size="12"
+  letter-spacing="5" fill="#5EDBFF">
+  WORLD OF OISHI / 06
+</text>
+
+<g transform="rotate(-8 400 330)">
+<rect x="125" y="100" width="550" height="460" fill="#E4E4D9"/>
+<path d="M160 180 H640 M160 260 H640 M160 340 H640 M160 420 H640 M160 500 H640" stroke="#122B35" stroke-opacity=".2"/>
+<g fill="#122B35">
+<rect x="170" y="390" width="55" height="110"/>
+<rect x="260" y="315" width="55" height="185"/>
+<rect x="350" y="350" width="55" height="150"/>
+<rect x="440" y="235" width="55" height="265"/>
+<rect x="530" y="170" width="55" height="330"/>
+</g>
+</g>
+<path d="M110 445 L265 295 L365 345 L650 100 M530 100 H650 V220" stroke="#5EDBFF" stroke-width="18" fill="none"/>
+<circle cx="640" cy="470" r="100" fill="#122B35" stroke="#5EDBFF" stroke-width="4"/>
+<text x="640" y="505" text-anchor="middle" font-size="100" fill="#5EDBFF">&#8599;</text>
+
+<text x="35" y="710"
+  font-weight="900"
+  font-size="75"
+  letter-spacing="-5"
+  fill="#F0E8DB">FINOVA</text>
+
+<text x="40" y="750"
+  font-size="12"
+  letter-spacing="3"
+  fill="#5EDBFF">VALUE IN PERSPECTIVE</text>
+
+<path d="M40 775H760"
+  stroke="#5EDBFF" stroke-width="3"/>
+</g>
+
+<rect width="800" height="800"
+  filter="url(#grain)"
+  opacity=".075"
+  style="mix-blend-mode:soft-light"/>
+</svg>

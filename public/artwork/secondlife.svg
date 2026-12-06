@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise"
+      baseFrequency=".72" numOctaves="3"
+      stitchTiles="stitch"/>
+  </filter>
+  <pattern id="grid" width="40" height="40"
+    patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none"
+      stroke="#A8D68D" stroke-opacity=".08"/>
+  </pattern>
+</defs>
+
+<rect width="800" height="800" fill="#213427"/>
+<rect width="800" height="800" fill="url(#grid)"/>
+
+<g font-family="Arial, sans-serif">
+<text x="35" y="40" font-size="12"
+  letter-spacing="5" fill="#A8D68D">
+  WORLD OF OISHI / 09
+</text>
+
+<circle cx="400" cy="335" r="255" fill="none" stroke="#A8D68D" stroke-width="3" stroke-dasharray="7 14"/>
+<g transform="rotate(-17 270 250)">
+<rect x="210" y="105" width="120" height="290" fill="#A8D68D" stroke="#213427" stroke-width="5"/>
+<path d="M230 125 V375" stroke="#213427" stroke-width="5"/>
+<text x="270" y="220" text-anchor="middle" font-size="20" fill="#213427">BOOKS</text>
+</g>
+<g transform="rotate(17 510 250)">
+<rect x="430" y="115" width="160" height="280" fill="#EBE4D4" stroke="#213427" stroke-width="5"/>
+<path d="M450 145 H570 M450 160 H570 M450 175 H570" stroke="#213427" stroke-width="3"/>
+</g>
+<path d="M140 315 L400 220 L660 315 V520 L400 610 L140 520Z" fill="#D1AE82" stroke="#213427" stroke-width="5"/>
+<path d="M140 315 L400 405 L660 315 M400 405 V610" stroke="#213427" stroke-width="5" fill="none"/>
+<path d="M400 525 Q310 465 340 440 Q370 420 400 455 Q430 420 460 440 Q490 465 400 525" fill="#213427"/>
+<path d="M80 210 Q55 110 170 85 Q180 185 80 210" fill="#A8D68D"/>
+<path d="M720 210 Q745 110 630 85 Q620 185 720 210" fill="#A8D68D"/>
+
+<text x="35" y="710"
+  font-weight="900"
+  font-size="75"
+  letter-spacing="-5"
+  fill="#F0E8DB">SECONDLIFE</text>
+
+<text x="40" y="750"
+  font-size="12"
+  letter-spacing="3"
+  fill="#A8D68D">GOOD THINGS DESERVE ANOTHER STORY</text>
+
+<path d="M40 775H760"
+  stroke="#A8D68D" stroke-width="3"/>
+</g>
+
+<rect width="800" height="800"
+  filter="url(#grain)"
+  opacity=".075"
+  style="mix-blend-mode:soft-light"/>
+</svg>

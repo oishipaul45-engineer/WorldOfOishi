@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+<defs>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise"
+      baseFrequency=".72" numOctaves="3"
+      stitchTiles="stitch"/>
+  </filter>
+  <pattern id="grid" width="40" height="40"
+    patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none"
+      stroke="#CFA0FF" stroke-opacity=".08"/>
+  </pattern>
+</defs>
+
+<rect width="800" height="800" fill="#21152F"/>
+<rect width="800" height="800" fill="url(#grid)"/>
+
+<g font-family="Arial, sans-serif">
+<text x="35" y="40" font-size="12"
+  letter-spacing="5" fill="#CFA0FF">
+  WORLD OF OISHI / 01
+</text>
+
+<ellipse cx="400" cy="340" rx="310" ry="105" transform="rotate(-35 400 340)" fill="none" stroke="#CFA0FF" stroke-width="2"/>
+<circle cx="400" cy="340" r="230" fill="none" stroke="#CFA0FF" stroke-dasharray="3 12"/>
+<g transform="rotate(-12 400 340)">
+<path d="M400 220 Q260 140 125 210 V475 Q270 405 400 490 Q530 405 675 475 V210 Q540 140 400 220" fill="#EAE1D5" stroke="#151515" stroke-width="4"/>
+<path d="M400 220 V490" stroke="#21152F" stroke-width="5"/>
+<path d="M155 260 Q270 210 365 270 M155 295 Q270 245 365 305 M155 330 Q270 280 365 340 M155 365 Q270 315 365 375" fill="none" stroke="#756380" stroke-width="3"/>
+<circle cx="535" cy="320" r="75" fill="none" stroke="#21152F" stroke-width="2"/>
+<path d="M535 245 V395 M460 320 H610 M480 265 L590 375" stroke="#21152F" stroke-width="2"/>
+</g>
+<g fill="#CFA0FF">
+<path d="M650 90 l9 25 25 9 -25 9 -9 25 -9 -25 -25 -9 25 -9Z"/>
+<circle cx="120" cy="140" r="8"/>
+<circle cx="690" cy="480" r="5"/>
+</g>
+
+<text x="35" y="710"
+  font-weight="900"
+  font-size="75"
+  letter-spacing="-5"
+  fill="#F0E8DB">AETHERA</text>
+
+<text x="40" y="750"
+  font-size="12"
+  letter-spacing="3"
+  fill="#CFA0FF">BEYOND THE ORDINARY</text>
+
+<path d="M40 775H760"
+  stroke="#CFA0FF" stroke-width="3"/>
+</g>
+
+<rect width="800" height="800"
+  filter="url(#grain)"
+  opacity=".075"
+  style="mix-blend-mode:soft-light"/>
+</svg>
