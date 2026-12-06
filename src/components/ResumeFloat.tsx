@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./ResumeFloat.css";
 
-const resumeUrl = `${import.meta.env.BASE_URL}resume/Oishi_Paul_Resume.pdf`;
+const resumeUrl = `${import.meta.env.BASE_URL}resume/Oishi_Paul_Resume_Updated%20%281%29.pdf?v=2`;
 
 export default function ResumeFloat() {
   const [open, setOpen] = useState(false);
