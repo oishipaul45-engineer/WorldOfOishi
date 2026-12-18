@@ -9,12 +9,6 @@
 I design posters for college events and build web apps. In both, I care about what catches your eye first. For **UNVOX**, it’s the tools that help someone communicate. For **SONORA**, it’s the next song.
 
 <p align="center">
-  <a href="https://unvox-web.onrender.com/"><strong>Try UNVOX ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://sonora-two-psi.vercel.app/"><strong>Play SONORA ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/oishi-paul-328a37399/">LinkedIn ↗</a>
-</p>
-
-<p align="center">
   <img src="./toolbox.png" width="89%" alt="Python, React, TypeScript, JavaScript, Node.js, PostgreSQL, Firebase, HTML and CSS" />
 </p>
 
